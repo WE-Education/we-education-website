@@ -1,0 +1,14 @@
+Upload these to the ROOT of your existing GitHub repository:
+- index.html
+- assets/ (complete folder)
+- courses-fees.dc.html
+- foundation.dc.html
+- international.dc.html
+- support.dc.html
+- learner-info.dc.html
+- contact.dc.html
+
+Keep filenames exactly as written. After committing, Vercel should automatically redeploy.
+
+The six new pages are first-draft content based on the supplied homepage and available details.
+Review programme details, entry requirements, fees, policies and support wording before treating them as final public information.
